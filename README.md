@@ -15,7 +15,8 @@ npm run dev
 
 Open locally: [http://localhost:5180](http://localhost:5180).
 
-Live: [https://demo1.analogcraft.ai](https://demo1.analogcraft.ai)
+Live: [https://compass-demo1-cgqbq.ondigitalocean.app](https://compass-demo1-cgqbq.ondigitalocean.app)
+(custom domain `demo1.analogcraft.ai` once Cloudflare CNAME is in place)
 
 ## Four tabs
 

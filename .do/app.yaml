@@ -14,10 +14,9 @@ ingress:
           prefix: /
 static_sites:
   - name: web
-    github:
-      repo: analogcraft/compass-demo
+    git:
+      repo_clone_url: https://github.com/MikeF404/compass-demo.git
       branch: main
-      deploy_on_push: true
     build_command: npm ci --include=dev && npm run build
     source_dir: /
     environment_slug: node-js
